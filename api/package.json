@@ -24,7 +24,7 @@
     "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "tldts": "^7.5.5"
+    "tldts": "^7.6.10"
   },
   "overrides": {
     "sharp": "0.35.5",
